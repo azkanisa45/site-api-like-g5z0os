@@ -1,0 +1,44 @@
+[
+  {
+    "timestamp": "2026-11-26T20:46:55.235262",
+    "target_uid": "7684610644",
+    "target_nickname": "BryanzㅤGank",
+    "server": "BD",
+    "before_like": 4326,
+    "after_like": 4326,
+    "likes_given": 0,
+    "status": 2,
+    "success": 0,
+    "failed": 360,
+    "elapsed": 4.3,
+    "stopped_early": true
+  },
+  {
+    "timestamp": "2026-11-26T20:49:25.425351",
+    "target_uid": "7684610644",
+    "target_nickname": "BryanzㅤGank",
+    "server": "BD",
+    "before_like": 4326,
+    "after_like": 4359,
+    "likes_given": 33,
+    "status": 1,
+    "success": 393,
+    "failed": 134,
+    "elapsed": 36.3,
+    "stopped_early": false
+  },
+  {
+    "timestamp": "2026-11-26T20:58:16.573931",
+    "target_uid": "2415045973",
+    "target_nickname": "KillerㅤGank",
+    "server": "BD",
+    "before_like": 4360,
+    "after_like": 4384,
+    "likes_given": 24,
+    "status": 1,
+    "success": 79,
+    "failed": 26,
+    "elapsed": 8.7,
+    "stopped_early": true
+  }
+]

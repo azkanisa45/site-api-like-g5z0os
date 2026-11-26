@@ -1,0 +1,80 @@
+===== SESSION STARTED: 2026-11-26T20:57:00.232481 =====
+🚀 Server started - Smart Like System! (OB55 | 7H Token Cache)
+🔗 JWT API = https://ff-jwt-api.lovable.app/api/public/token (no key required)
+📦 JWT Response format: { region, status, team, token, token_access, uid }
+🔓 Auth      = NONE (public access, no API key)
+♻️  Async loop = persistent background thread (fix 'Event loop is closed')
+⏱️  Token Cache TTL = 25200s (7 hours)
+⚡ Batch size = 15 | Delay = 0.1s | Max = 2000
+🛑 Early stop: 2× stagnan (cek tiap 1 batch)
+📝 Debug log → debug.txt (real-time)
+💾 Auto-save  → results/ + likes_history.json
+📁 Account files:
+   - accounts_ind.json (IND)
+   - accounts_br.json  (BR/US/SAC/NA)
+   - accounts_bd.json  (BD/RU)
+📂 Loading from: accounts_bd.json for server BD
+✅ Total 527 accounts loaded for BD
+✅ Token generated with UID: 8056825722
+📂 Loading from: accounts_bd.json for server BD
+✅ Total 527 accounts loaded for BD
+📊 Total: 527 | Fresh: 527 | Liked: 0
+⚡ Processing 527 accounts in 36 batches
+[JWT HTTP 400] UID 8260368126
+[JWT HTTP 400] UID 8264427924
+[JWT HTTP 400] UID 8260363706
+[JWT HTTP 400] UID 8260361498
+   ✨ Likes naik +4 → total 4364
+[JWT HTTP 400] UID 8260357358
+[JWT HTTP 400] UID 8260362347
+[JWT HTTP 400] UID 8260356839
+   ✨ Likes naik +5 → total 4369
+[JWT HTTP 400] UID 8264428228
+[JWT HTTP 400] UID 8260367173
+[JWT HTTP 400] UID 8264427625
+   ✨ Likes naik +6 → total 4375
+[JWT HTTP 400] UID 8260361891
+[JWT HTTP 400] UID 8260364209
+   ✨ Likes naik +5 → total 4380
+[JWT HTTP 400] UID 8260368748
+[JWT HTTP 400] UID 8260364691
+[JWT HTTP 400] UID 8260362281
+[JWT HTTP 400] UID 8260364472
+[JWT HTTP 400] UID 8260364462
+[JWT HTTP 400] UID 8260363349
+[JWT HTTP 400] UID 8260364313
+   ✨ Likes naik +4 → total 4384
+   ⏳ 75/527 diproses | ✅ HTTP 200: 56 | ❌ Gagal: 19
+[JWT HTTP 400] UID 8264428308
+[JWT HTTP 400] UID 8260355867
+   🔍 Stagnation check #1: likes=4384 (no increase)
+[JWT HTTP 400] UID 8260366772
+[JWT HTTP 400] UID 8260360458
+[JWT HTTP 400] UID 8260355473
+[JWT HTTP 400] UID 8264427715
+[JWT HTTP 400] UID 8260364437
+   🔍 Stagnation check #2: likes=4384 (no increase)
+   🛑 Like stagnan 2× berturut-turut — stop early! (hemat 422 akun)
+
+====================================================================
+🎯 TARGET UID : 2415045973
+🌍 SERVER     : BD
+⚠️ EARLY STOPPED — like stagnan (FF cap reached)
+====================================================================
+
+✅ HTTP 200 SUCCESS (79 akun)
+❌ FAILED ACCOUNTS (26 akun)
+
+────────────────────────────────────────────────────────────────────
+📊 SUMMARY (VERIFIED)
+────────────────────────────────────────────────────────────────────
+   📁 Total akun dimuat           : 527
+   🚀 Akun diproses               : 105/527
+   ✅ Total akun HTTP 200         : 79 akun
+   ❌ Total akun gagal            : 26 akun
+   ⏱️  Waktu eksekusi             : 8.7s
+────────────────────────────────────────────────────────────────────
+   🎯 LIKE YANG BENAR-BENAR MASUK KE TARGET 2415045973 : +24
+====================================================================
+
+💾 [AUTO-SAVE] Result saved → results/2415045973_BD_20261126_205816_578073.json
